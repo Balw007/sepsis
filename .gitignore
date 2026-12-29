@@ -1,0 +1,5 @@
+archive.zip
+*.csv
+*.pkl
+__pycache__/
+.pytest_cache/
