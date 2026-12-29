@@ -1,0 +1,78 @@
+{
+  "chosen": "random_forest_smote",
+  "validation_pr_auc": {
+    "logistic_regression": 0.07495920498445892,
+    "random_forest_weighted": 0.08225153226542155,
+    "random_forest_smote": 0.08808394415124926,
+    "gradient_boosting": 0.08748438953969058
+  },
+  "test": {
+    "logistic_regression": {
+      "roc_auc": 0.7936104119515308,
+      "pr_auc": 0.08222558196189132,
+      "row_recall": 0.1938483547925608,
+      "row_precision": 0.12906810604857913,
+      "sepsis_patients_flagged": 0.32727272727272727,
+      "other_patients_flagged": 0.022455890215647836
+    },
+    "random_forest_weighted": {
+      "roc_auc": 0.8270606702279643,
+      "pr_auc": 0.11472449199232418,
+      "row_recall": 0.28183118741058655,
+      "row_precision": 0.1454769230769231,
+      "sepsis_patients_flagged": 0.37272727272727274,
+      "other_patients_flagged": 0.023168775619319196
+    },
+    "random_forest_smote": {
+      "roc_auc": 0.8320014138164344,
+      "pr_auc": 0.11707792125590971,
+      "row_recall": 0.2870767763471626,
+      "row_precision": 0.15277249080065983,
+      "sepsis_patients_flagged": 0.3613636363636364,
+      "other_patients_flagged": 0.012119051862413117
+    },
+    "gradient_boosting": {
+      "roc_auc": 0.8388178213080828,
+      "pr_auc": 0.11568298188892473,
+      "row_recall": 0.28564616118264186,
+      "row_precision": 0.14843266014124643,
+      "sepsis_patients_flagged": 0.4636363636363636,
+      "other_patients_flagged": 0.031188736410621993
+    }
+  },
+  "thresholds": {
+    "medium": 0.13304099961462565,
+    "high": 0.4034012664417856
+  },
+  "test_at_medium": {
+    "roc_auc": 0.8320014138164344,
+    "pr_auc": 0.11707792125590971,
+    "row_recall": 0.7491654744873629,
+    "row_precision": 0.053757185874623595,
+    "sepsis_patients_flagged": 0.8818181818181818,
+    "other_patients_flagged": 0.4366423097487079
+  },
+  "risk_bands": {
+    "low": {
+      "rows": 175854,
+      "sepsis_rate": 0.005982235263343455
+    },
+    "medium": {
+      "rows": 50567,
+      "sepsis_rate": 0.03832539007653213
+    },
+    "high": {
+      "rows": 7881,
+      "sepsis_rate": 0.15277249080065983
+    }
+  },
+  "boosting_without_iculos": {
+    "roc_auc": 0.8037532270410164,
+    "pr_auc": 0.07962713866445036,
+    "row_recall": 0.25774916547448734,
+    "row_precision": 0.09932010290334436,
+    "sepsis_patients_flagged": 0.5295454545454545,
+    "other_patients_flagged": 0.09641775084655142
+  },
+  "test_prevalence": 0.01789997524562317
+}
